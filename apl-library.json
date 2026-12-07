@@ -1,0 +1,20 @@
+{
+  "name": "dataclass_csv",
+  "package": "dataclass-csv",
+  "version": "1.0.0",
+  "title": "مكتبة dataclass_csv — مكتبة dataclass_csv للغة APL للغة APL",
+  "description": "مكتبة dataclass_csv للغة APL. كلمات عربية للغة APL تلف حزمة dataclass_csv.",
+  "entry": "dataclass_csv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dataclass-csv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dataclass_csv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dataclass_csv"
+}
